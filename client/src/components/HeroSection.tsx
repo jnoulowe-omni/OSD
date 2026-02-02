@@ -1,6 +1,7 @@
 import { Button } from "@/components/ui/button";
 import { ArrowRight, ChevronDown } from "lucide-react";
 import { motion } from "framer-motion";
+import logoImage from "@assets/ChatGPT_Image_Feb_2,_2026,_05_23_46_PM_(1)_1770071315030.png";
 
 export function HeroSection() {
   const scrollToSection = (href: string) => {
@@ -31,6 +32,20 @@ export function HeroSection() {
       </div>
 
       <div className="relative z-10 max-w-5xl mx-auto px-6 text-center">
+        <motion.div
+          initial={{ opacity: 0, scale: 0.8 }}
+          animate={{ opacity: 1, scale: 1 }}
+          transition={{ duration: 0.8, delay: 0.1 }}
+          className="mb-8"
+        >
+          <img
+            src={logoImage}
+            alt="OMNI SYSTEMS"
+            className="h-24 sm:h-32 md:h-40 w-auto mx-auto brightness-0 invert drop-shadow-2xl"
+            data-testid="hero-logo"
+          />
+        </motion.div>
+
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
