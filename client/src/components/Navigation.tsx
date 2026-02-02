@@ -43,7 +43,7 @@ export function Navigation() {
           : "bg-transparent"
       }`}
     >
-      <nav className="max-w-7xl mx-auto px-6 py-8">
+      <nav className="max-w-7xl mx-auto px-6 py-10">
         <div className="flex items-center justify-between gap-4">
           <button
             onClick={() => scrollToSection("#hero")}
@@ -53,7 +53,7 @@ export function Navigation() {
             <img
               src={logoImage}
               alt="OMNI SYSTEMS"
-              className="h-32 sm:h-36 md:h-40 w-auto brightness-0 invert transition-transform duration-300 group-hover:scale-105"
+              className="h-40 sm:h-48 md:h-56 w-auto brightness-0 invert transition-transform duration-300 group-hover:scale-105"
               data-testid="nav-logo"
             />
           </button>
