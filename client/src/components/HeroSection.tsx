@@ -41,7 +41,7 @@ export function HeroSection() {
           <img
             src={logoImage}
             alt="OMNI SYSTEMS"
-            className="h-24 sm:h-32 md:h-40 w-auto mx-auto brightness-0 invert drop-shadow-2xl"
+            className="h-32 sm:h-44 md:h-56 lg:h-64 w-auto mx-auto brightness-0 invert drop-shadow-2xl"
             data-testid="hero-logo"
           />
         </motion.div>
