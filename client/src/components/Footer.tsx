@@ -41,7 +41,7 @@ export function Footer() {
               <img
                 src={logoImage}
                 alt="OMNI SYSTEMS"
-                className="h-16 w-auto brightness-0 invert"
+                className="h-24 w-auto brightness-0 invert"
                 data-testid="footer-logo-img"
               />
             </button>
